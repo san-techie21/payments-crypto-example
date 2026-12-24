@@ -1,0 +1,7 @@
+server:
+  port: 8443
+  ssl:
+    enabled-protocols: TLSv1.2,TLSv1.3
+partner-gateway:
+  ssl:
+    protocol: TLSv1.1
